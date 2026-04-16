@@ -1,0 +1,24 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #222;
+    color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    background-color: #333;
+    border: 2px solid #eee;
+    background-image: url('boxing_ring.png'); /* 設定擂台背景圖片 */
+    background-size: cover; /* 圖片覆蓋整個畫布 */
+    background-position: center; /* 圖片置中 */
+    background-repeat: no-repeat; /* 不重複 */
+}
+
+h1 {
+    margin-bottom: 20px;
+}
